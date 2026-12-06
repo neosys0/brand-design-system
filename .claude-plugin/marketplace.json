@@ -1,0 +1,13 @@
+{
+  "name": "brand-marketplace",
+  "owner": {
+    "name": "Organization"
+  },
+  "plugins": [
+    {
+      "name": "brand-design-system",
+      "source": "./brand-design-system",
+      "description": "Design system officiel de l'organisation pour Claude Design et Slides."
+    }
+  ]
+}
