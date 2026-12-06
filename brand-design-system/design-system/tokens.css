@@ -1,52 +1,100 @@
-/* Brand Design System */
+/* Brand Design System — AI News of the Week */
 :root {
-  --surface: #ffffff;
-  --surface-subtle: #f6f8fa;
-  --ink: #111827;
-  --ink-muted: #4b5563;
-  --brand: #0b5fff;
-  --on-brand: #ffffff;
-  --border: #e5e7eb;
+  --surface: #040914;
+  --surface-elevated: #050b14;
+  --surface-card: rgba(10, 22, 40, 0.88);
+  --glow-accent: #16365b;
+
+  --ink: #f4f7fb;
+  --ink-secondary: #d6e2f0;
+  --ink-muted: #9ba9bd;
+
+  --brand: #49e5ff;
+  --on-brand: #040914;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #ff5f6d;
+
+  --border: rgba(73, 229, 255, 0.28);
+  --border-strong: rgba(73, 229, 255, 0.45);
 
   --space-1: 8px;
   --space-2: 16px;
   --space-3: 24px;
   --space-4: 48px;
 
-  --radius-sm: 6px;
-  --radius-md: 10px;
+  --radius-md: 18px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
 
   --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-mono: "Space Mono", "Consolas", monospace;
 }
 
-.heading {
+body {
+  background: var(--surface);
+  color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 32px;
-  line-height: 40px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 14px;
   font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.hero-title {
+  font-family: var(--font-sans);
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.04em;
   color: var(--ink);
 }
 
-.subheading {
+.title {
   font-family: var(--font-sans);
-  font-size: 20px;
-  line-height: 28px;
-  font-weight: 600;
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
   color: var(--ink);
 }
 
-.body {
+.sub {
   font-family: var(--font-sans);
-  font-size: 16px;
-  line-height: 24px;
+  font-size: 22px;
+  line-height: 1.4;
   font-weight: 400;
-  color: var(--ink);
+  color: var(--ink-secondary);
 }
 
 .caption {
   font-family: var(--font-sans);
-  font-size: 13px;
-  line-height: 18px;
+  font-size: 14px;
+  line-height: 1.5;
   font-weight: 400;
   color: var(--ink-muted);
+}
+
+.accent {
+  color: var(--brand);
+}
+
+.accent-bar {
+  width: 140px;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--brand);
+}
+
+.card {
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(10px);
+  padding: var(--space-3);
 }
