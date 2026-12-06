@@ -1,0 +1,52 @@
+/* Brand Design System */
+:root {
+  --surface: #ffffff;
+  --surface-subtle: #f6f8fa;
+  --ink: #111827;
+  --ink-muted: #4b5563;
+  --brand: #0b5fff;
+  --on-brand: #ffffff;
+  --border: #e5e7eb;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.heading {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.subheading {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.caption {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
